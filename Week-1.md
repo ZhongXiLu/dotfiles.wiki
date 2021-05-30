@@ -73,6 +73,10 @@ So, using yadm I made my first commits to save all the configurations on GitHub.
 
 ---
 
+[Next week](https://github.com/ZhongXiLu/dotfiles/wiki/Week-2)
+
+---
+
 ## Screenshot
 
 ![](https://i.imgur.com/vyyxrvL.png)
