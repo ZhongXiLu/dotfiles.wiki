@@ -35,6 +35,10 @@ I used to store some configuration files in `Library/` and `.oh-my-zsh`, but thi
 
 ---
 
+[Next week]()
+
+---
+
 ## Screenshot
 
 I changed the zsh prompt to be an arrow too 😉.
