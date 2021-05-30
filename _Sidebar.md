@@ -7,8 +7,8 @@
 <details>
 <summary><a href="https://github.com/ZhongXiLu/dotfiles/wiki/Log">Log</a></summary>
 <ul>
-<li>Week 1</li>
-<li>Week 2</li>
+<li><a href="https://github.com/ZhongXiLu/dotfiles/wiki/Week-1">Week 1</a></li>
+<li><a href="https://github.com/ZhongXiLu/dotfiles/wiki/Week-2">Week 2</a></li>
 </ul>
 </details>
 </li>
