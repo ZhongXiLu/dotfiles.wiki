@@ -66,6 +66,11 @@ So, using yadm I made my first commits to save all the configurations on GitHub.
 - Added Sublime Text configuration
 - Added `Brewfile` (**Note**: I learned that you could actually install most GUI apps with Homebrew cask too, so I listed them here as well)
 
+## TODO's (for next week)
+
+- Create bootstrap scripts
+- Continue customizing
+
 ---
 
 ## Screenshot
